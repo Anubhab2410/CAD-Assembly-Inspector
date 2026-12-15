@@ -1,0 +1,830 @@
+{
+  "case_id": "root",
+  "summary": {
+    "expected_parts": 32,
+    "visible_parts": 8,
+    "present": 6,
+    "absent": 2,
+    "not_visible": 24,
+    "uncertain": 0,
+    "verified_completeness_pct": 75.0
+  },
+  "validation": {
+    "is_valid": true,
+    "schema_format": "bg_fg_stencil",
+    "errors": [],
+    "warnings": [
+      "Ignored duplicate files: 0000 (2).json, BG_00 (2).png, FG_00 (2).png, Mask_00_00 (2).bmp",
+      "10 JSON components have 0 pixels in mask (expected if occluded/back-facing)."
+    ],
+    "unmapped_mask_values": []
+  },
+  "registration": {
+    "success": true,
+    "method": "STRUCTURAL_EDGE_ECC_HOMOGRAPHY",
+    "reprojection_error_px": 14.8594,
+    "inlier_count": 57,
+    "total_matches": 60,
+    "inlier_ratio": 0.95,
+    "silhouette_iou": 0.617,
+    "edge_alignment_score": 0.7546,
+    "confidence": 0.7872,
+    "failure_reason": null,
+    "warnings": [
+      "Sparse keypoint matches between synthetic CAD and metallic Real surface; switched to structural edge-ECC registration."
+    ]
+  },
+  "output_files": {
+    "overlay_combined": "outputs\\root\\overlay_combined.png",
+    "overlay_present_only": "outputs\\root\\overlay_present_only.png",
+    "overlay_absent_only": "outputs\\root\\overlay_absent_only.png",
+    "registration_diagnostic": "outputs\\root\\registration_diagnostic.png",
+    "evidence_cards": "outputs\\root\\evidence_cards\\Bolts_M8_2_ABSENT.png;outputs\\root\\evidence_cards\\Bolts_M8_1_ABSENT.png"
+  },
+  "components": [
+    {
+      "name": "Side cover 2",
+      "pixel_value": 1,
+      "category": "cover_plate",
+      "status": "NOT_VISIBLE",
+      "confidence": 0.99,
+      "reasoning": "Zero or negligible visible pixels in CAD view (occluded/back-facing).",
+      "cad_bbox": null,
+      "real_bbox": null,
+      "cad_area_px": 0,
+      "metrics": {
+        "edge_density_real": null,
+        "edge_density_cad": null,
+        "gradient_mag_real": null,
+        "lbp_similarity": null,
+        "ssim_score": null,
+        "ncc_score": null,
+        "edge_iou_score": null,
+        "contrast_against_surrounding": null,
+        "boundary_coverage": null
+      }
+    },
+    {
+      "name": "Side cover-1",
+      "pixel_value": 2,
+      "category": "cover_plate",
+      "status": "PRESENT",
+      "confidence": 0.875,
+      "reasoning": "Structural plate/body boundary verified (edge_match=0.89, struct_ncc=0.60).",
+      "cad_bbox": [
+        1038,
+        622,
+        1914,
+        1319
+      ],
+      "real_bbox": [
+        1033,
+        633,
+        1903,
+        1322
+      ],
+      "cad_area_px": 543873,
+      "metrics": {
+        "edge_density_real": 0.01,
+        "edge_density_cad": 0.004,
+        "gradient_mag_real": 9.6012,
+        "lbp_similarity": 0.7104,
+        "ssim_score": 0.0426,
+        "ncc_score": 0.5962,
+        "edge_iou_score": 0.8921,
+        "contrast_against_surrounding": 0.5301,
+        "boundary_coverage": 1.0
+      }
+    },
+    {
+      "name": "Large_washer-2",
+      "pixel_value": 3,
+      "category": "fastener_washer",
+      "status": "NOT_VISIBLE",
+      "confidence": 0.99,
+      "reasoning": "Zero or negligible visible pixels in CAD view (occluded/back-facing).",
+      "cad_bbox": null,
+      "real_bbox": null,
+      "cad_area_px": 0,
+      "metrics": {
+        "edge_density_real": null,
+        "edge_density_cad": null,
+        "gradient_mag_real": null,
+        "lbp_similarity": null,
+        "ssim_score": null,
+        "ncc_score": null,
+        "edge_iou_score": null,
+        "contrast_against_surrounding": null,
+        "boundary_coverage": null
+      }
+    },
+    {
+      "name": "Large_washer-3",
+      "pixel_value": 4,
+      "category": "fastener_washer",
+      "status": "NOT_VISIBLE",
+      "confidence": 0.99,
+      "reasoning": "Zero or negligible visible pixels in CAD view (occluded/back-facing).",
+      "cad_bbox": null,
+      "real_bbox": null,
+      "cad_area_px": 0,
+      "metrics": {
+        "edge_density_real": null,
+        "edge_density_cad": null,
+        "gradient_mag_real": null,
+        "lbp_similarity": null,
+        "ssim_score": null,
+        "ncc_score": null,
+        "edge_iou_score": null,
+        "contrast_against_surrounding": null,
+        "boundary_coverage": null
+      }
+    },
+    {
+      "name": "Large_washer-4",
+      "pixel_value": 5,
+      "category": "fastener_washer",
+      "status": "NOT_VISIBLE",
+      "confidence": 0.99,
+      "reasoning": "Zero or negligible visible pixels in CAD view (occluded/back-facing).",
+      "cad_bbox": null,
+      "real_bbox": null,
+      "cad_area_px": 0,
+      "metrics": {
+        "edge_density_real": null,
+        "edge_density_cad": null,
+        "gradient_mag_real": null,
+        "lbp_similarity": null,
+        "ssim_score": null,
+        "ncc_score": null,
+        "edge_iou_score": null,
+        "contrast_against_surrounding": null,
+        "boundary_coverage": null
+      }
+    },
+    {
+      "name": "Large_washer-5",
+      "pixel_value": 6,
+      "category": "fastener_washer",
+      "status": "NOT_VISIBLE",
+      "confidence": 0.99,
+      "reasoning": "Zero or negligible visible pixels in CAD view (occluded/back-facing).",
+      "cad_bbox": null,
+      "real_bbox": null,
+      "cad_area_px": 0,
+      "metrics": {
+        "edge_density_real": null,
+        "edge_density_cad": null,
+        "gradient_mag_real": null,
+        "lbp_similarity": null,
+        "ssim_score": null,
+        "ncc_score": null,
+        "edge_iou_score": null,
+        "contrast_against_surrounding": null,
+        "boundary_coverage": null
+      }
+    },
+    {
+      "name": "Large_washer-1",
+      "pixel_value": 7,
+      "category": "fastener_washer",
+      "status": "NOT_VISIBLE",
+      "confidence": 0.99,
+      "reasoning": "Zero or negligible visible pixels in CAD view (occluded/back-facing).",
+      "cad_bbox": null,
+      "real_bbox": null,
+      "cad_area_px": 0,
+      "metrics": {
+        "edge_density_real": null,
+        "edge_density_cad": null,
+        "gradient_mag_real": null,
+        "lbp_similarity": null,
+        "ssim_score": null,
+        "ncc_score": null,
+        "edge_iou_score": null,
+        "contrast_against_surrounding": null,
+        "boundary_coverage": null
+      }
+    },
+    {
+      "name": "Small_Washer_2",
+      "pixel_value": 8,
+      "category": "fastener_washer",
+      "status": "NOT_VISIBLE",
+      "confidence": 0.99,
+      "reasoning": "Zero or negligible visible pixels in CAD view (occluded/back-facing).",
+      "cad_bbox": null,
+      "real_bbox": null,
+      "cad_area_px": 0,
+      "metrics": {
+        "edge_density_real": null,
+        "edge_density_cad": null,
+        "gradient_mag_real": null,
+        "lbp_similarity": null,
+        "ssim_score": null,
+        "ncc_score": null,
+        "edge_iou_score": null,
+        "contrast_against_surrounding": null,
+        "boundary_coverage": null
+      }
+    },
+    {
+      "name": "Small_Washer_1",
+      "pixel_value": 9,
+      "category": "fastener_washer",
+      "status": "NOT_VISIBLE",
+      "confidence": 0.99,
+      "reasoning": "Zero or negligible visible pixels in CAD view (occluded/back-facing).",
+      "cad_bbox": null,
+      "real_bbox": null,
+      "cad_area_px": 0,
+      "metrics": {
+        "edge_density_real": null,
+        "edge_density_cad": null,
+        "gradient_mag_real": null,
+        "lbp_similarity": null,
+        "ssim_score": null,
+        "ncc_score": null,
+        "edge_iou_score": null,
+        "contrast_against_surrounding": null,
+        "boundary_coverage": null
+      }
+    },
+    {
+      "name": "Nuts_M10_5",
+      "pixel_value": 10,
+      "category": "fastener_nut",
+      "status": "NOT_VISIBLE",
+      "confidence": 0.99,
+      "reasoning": "Zero or negligible visible pixels in CAD view (occluded/back-facing).",
+      "cad_bbox": null,
+      "real_bbox": null,
+      "cad_area_px": 0,
+      "metrics": {
+        "edge_density_real": null,
+        "edge_density_cad": null,
+        "gradient_mag_real": null,
+        "lbp_similarity": null,
+        "ssim_score": null,
+        "ncc_score": null,
+        "edge_iou_score": null,
+        "contrast_against_surrounding": null,
+        "boundary_coverage": null
+      }
+    },
+    {
+      "name": "Nuts_M10_4",
+      "pixel_value": 11,
+      "category": "fastener_nut",
+      "status": "NOT_VISIBLE",
+      "confidence": 0.99,
+      "reasoning": "Zero or negligible visible pixels in CAD view (occluded/back-facing).",
+      "cad_bbox": null,
+      "real_bbox": null,
+      "cad_area_px": 0,
+      "metrics": {
+        "edge_density_real": null,
+        "edge_density_cad": null,
+        "gradient_mag_real": null,
+        "lbp_similarity": null,
+        "ssim_score": null,
+        "ncc_score": null,
+        "edge_iou_score": null,
+        "contrast_against_surrounding": null,
+        "boundary_coverage": null
+      }
+    },
+    {
+      "name": "Nuts_M10_3",
+      "pixel_value": 12,
+      "category": "fastener_nut",
+      "status": "NOT_VISIBLE",
+      "confidence": 0.99,
+      "reasoning": "Zero or negligible visible pixels in CAD view (occluded/back-facing).",
+      "cad_bbox": null,
+      "real_bbox": null,
+      "cad_area_px": 0,
+      "metrics": {
+        "edge_density_real": null,
+        "edge_density_cad": null,
+        "gradient_mag_real": null,
+        "lbp_similarity": null,
+        "ssim_score": null,
+        "ncc_score": null,
+        "edge_iou_score": null,
+        "contrast_against_surrounding": null,
+        "boundary_coverage": null
+      }
+    },
+    {
+      "name": "Nuts_M10_2",
+      "pixel_value": 13,
+      "category": "fastener_nut",
+      "status": "NOT_VISIBLE",
+      "confidence": 0.99,
+      "reasoning": "Zero or negligible visible pixels in CAD view (occluded/back-facing).",
+      "cad_bbox": null,
+      "real_bbox": null,
+      "cad_area_px": 0,
+      "metrics": {
+        "edge_density_real": null,
+        "edge_density_cad": null,
+        "gradient_mag_real": null,
+        "lbp_similarity": null,
+        "ssim_score": null,
+        "ncc_score": null,
+        "edge_iou_score": null,
+        "contrast_against_surrounding": null,
+        "boundary_coverage": null
+      }
+    },
+    {
+      "name": "Nuts_M10_1",
+      "pixel_value": 14,
+      "category": "fastener_nut",
+      "status": "NOT_VISIBLE",
+      "confidence": 0.99,
+      "reasoning": "Zero or negligible visible pixels in CAD view (occluded/back-facing).",
+      "cad_bbox": null,
+      "real_bbox": null,
+      "cad_area_px": 0,
+      "metrics": {
+        "edge_density_real": null,
+        "edge_density_cad": null,
+        "gradient_mag_real": null,
+        "lbp_similarity": null,
+        "ssim_score": null,
+        "ncc_score": null,
+        "edge_iou_score": null,
+        "contrast_against_surrounding": null,
+        "boundary_coverage": null
+      }
+    },
+    {
+      "name": "Bolts_M10_5",
+      "pixel_value": 15,
+      "category": "fastener_bolt",
+      "status": "PRESENT",
+      "confidence": 0.8318,
+      "reasoning": "3D metallic fastener signature detected (gmag=31.5 vs plate 4.2, IQR=113, edge_dens=0.035).",
+      "cad_bbox": [
+        548,
+        1332,
+        584,
+        1467
+      ],
+      "real_bbox": [
+        563,
+        1322,
+        600,
+        1455
+      ],
+      "cad_area_px": 4074,
+      "metrics": {
+        "edge_density_real": 0.0351,
+        "edge_density_cad": 0.0367,
+        "gradient_mag_real": 31.4735,
+        "lbp_similarity": 0.8843,
+        "ssim_score": 0.3216,
+        "ncc_score": 0.4925,
+        "edge_iou_score": 0.3676,
+        "contrast_against_surrounding": 1.4528,
+        "boundary_coverage": 1.0
+      }
+    },
+    {
+      "name": "Bolts_M10_4",
+      "pixel_value": 16,
+      "category": "fastener_bolt",
+      "status": "NOT_VISIBLE",
+      "confidence": 0.99,
+      "reasoning": "Zero or negligible visible pixels in CAD view (occluded/back-facing).",
+      "cad_bbox": null,
+      "real_bbox": null,
+      "cad_area_px": 0,
+      "metrics": {
+        "edge_density_real": null,
+        "edge_density_cad": null,
+        "gradient_mag_real": null,
+        "lbp_similarity": null,
+        "ssim_score": null,
+        "ncc_score": null,
+        "edge_iou_score": null,
+        "contrast_against_surrounding": null,
+        "boundary_coverage": null
+      }
+    },
+    {
+      "name": "Bolts_M10_3",
+      "pixel_value": 17,
+      "category": "fastener_bolt",
+      "status": "NOT_VISIBLE",
+      "confidence": 0.99,
+      "reasoning": "Zero or negligible visible pixels in CAD view (occluded/back-facing).",
+      "cad_bbox": null,
+      "real_bbox": null,
+      "cad_area_px": 0,
+      "metrics": {
+        "edge_density_real": null,
+        "edge_density_cad": null,
+        "gradient_mag_real": null,
+        "lbp_similarity": null,
+        "ssim_score": null,
+        "ncc_score": null,
+        "edge_iou_score": null,
+        "contrast_against_surrounding": null,
+        "boundary_coverage": null
+      }
+    },
+    {
+      "name": "Bolts_M10_2",
+      "pixel_value": 18,
+      "category": "fastener_bolt",
+      "status": "NOT_VISIBLE",
+      "confidence": 0.99,
+      "reasoning": "Zero or negligible visible pixels in CAD view (occluded/back-facing).",
+      "cad_bbox": null,
+      "real_bbox": null,
+      "cad_area_px": 0,
+      "metrics": {
+        "edge_density_real": null,
+        "edge_density_cad": null,
+        "gradient_mag_real": null,
+        "lbp_similarity": null,
+        "ssim_score": null,
+        "ncc_score": null,
+        "edge_iou_score": null,
+        "contrast_against_surrounding": null,
+        "boundary_coverage": null
+      }
+    },
+    {
+      "name": "Bolts_M10_1",
+      "pixel_value": 19,
+      "category": "fastener_bolt",
+      "status": "PRESENT",
+      "confidence": 0.9681,
+      "reasoning": "3D metallic fastener signature detected (gmag=58.5 vs plate 4.2, IQR=130, edge_dens=0.119).",
+      "cad_bbox": [
+        505,
+        413,
+        545,
+        558
+      ],
+      "real_bbox": [
+        507,
+        428,
+        549,
+        573
+      ],
+      "cad_area_px": 4708,
+      "metrics": {
+        "edge_density_real": 0.1186,
+        "edge_density_cad": 0.0316,
+        "gradient_mag_real": 58.511,
+        "lbp_similarity": 0.8724,
+        "ssim_score": 0.1258,
+        "ncc_score": 0.4936,
+        "edge_iou_score": 0.4097,
+        "contrast_against_surrounding": 1.0262,
+        "boundary_coverage": 1.0
+      }
+    },
+    {
+      "name": "Nuts_M8_6",
+      "pixel_value": 20,
+      "category": "fastener_nut",
+      "status": "NOT_VISIBLE",
+      "confidence": 0.99,
+      "reasoning": "Zero or negligible visible pixels in CAD view (occluded/back-facing).",
+      "cad_bbox": null,
+      "real_bbox": null,
+      "cad_area_px": 0,
+      "metrics": {
+        "edge_density_real": null,
+        "edge_density_cad": null,
+        "gradient_mag_real": null,
+        "lbp_similarity": null,
+        "ssim_score": null,
+        "ncc_score": null,
+        "edge_iou_score": null,
+        "contrast_against_surrounding": null,
+        "boundary_coverage": null
+      }
+    },
+    {
+      "name": "Nuts_M8_5",
+      "pixel_value": 21,
+      "category": "fastener_nut",
+      "status": "NOT_VISIBLE",
+      "confidence": 0.99,
+      "reasoning": "Zero or negligible visible pixels in CAD view (occluded/back-facing).",
+      "cad_bbox": null,
+      "real_bbox": null,
+      "cad_area_px": 0,
+      "metrics": {
+        "edge_density_real": null,
+        "edge_density_cad": null,
+        "gradient_mag_real": null,
+        "lbp_similarity": null,
+        "ssim_score": null,
+        "ncc_score": null,
+        "edge_iou_score": null,
+        "contrast_against_surrounding": null,
+        "boundary_coverage": null
+      }
+    },
+    {
+      "name": "Nuts_M8_4",
+      "pixel_value": 22,
+      "category": "fastener_nut",
+      "status": "NOT_VISIBLE",
+      "confidence": 0.99,
+      "reasoning": "Zero or negligible visible pixels in CAD view (occluded/back-facing).",
+      "cad_bbox": null,
+      "real_bbox": null,
+      "cad_area_px": 0,
+      "metrics": {
+        "edge_density_real": null,
+        "edge_density_cad": null,
+        "gradient_mag_real": null,
+        "lbp_similarity": null,
+        "ssim_score": null,
+        "ncc_score": null,
+        "edge_iou_score": null,
+        "contrast_against_surrounding": null,
+        "boundary_coverage": null
+      }
+    },
+    {
+      "name": "Nuts_M8_3",
+      "pixel_value": 23,
+      "category": "fastener_nut",
+      "status": "NOT_VISIBLE",
+      "confidence": 0.99,
+      "reasoning": "Zero or negligible visible pixels in CAD view (occluded/back-facing).",
+      "cad_bbox": null,
+      "real_bbox": null,
+      "cad_area_px": 0,
+      "metrics": {
+        "edge_density_real": null,
+        "edge_density_cad": null,
+        "gradient_mag_real": null,
+        "lbp_similarity": null,
+        "ssim_score": null,
+        "ncc_score": null,
+        "edge_iou_score": null,
+        "contrast_against_surrounding": null,
+        "boundary_coverage": null
+      }
+    },
+    {
+      "name": "Nuts_M8_2",
+      "pixel_value": 24,
+      "category": "fastener_nut",
+      "status": "NOT_VISIBLE",
+      "confidence": 0.99,
+      "reasoning": "Zero or negligible visible pixels in CAD view (occluded/back-facing).",
+      "cad_bbox": null,
+      "real_bbox": null,
+      "cad_area_px": 0,
+      "metrics": {
+        "edge_density_real": null,
+        "edge_density_cad": null,
+        "gradient_mag_real": null,
+        "lbp_similarity": null,
+        "ssim_score": null,
+        "ncc_score": null,
+        "edge_iou_score": null,
+        "contrast_against_surrounding": null,
+        "boundary_coverage": null
+      }
+    },
+    {
+      "name": "Nuts_M8_1",
+      "pixel_value": 25,
+      "category": "fastener_nut",
+      "status": "NOT_VISIBLE",
+      "confidence": 0.99,
+      "reasoning": "Zero or negligible visible pixels in CAD view (occluded/back-facing).",
+      "cad_bbox": null,
+      "real_bbox": null,
+      "cad_area_px": 0,
+      "metrics": {
+        "edge_density_real": null,
+        "edge_density_cad": null,
+        "gradient_mag_real": null,
+        "lbp_similarity": null,
+        "ssim_score": null,
+        "ncc_score": null,
+        "edge_iou_score": null,
+        "contrast_against_surrounding": null,
+        "boundary_coverage": null
+      }
+    },
+    {
+      "name": "Bolts_M8_6",
+      "pixel_value": 26,
+      "category": "fastener_bolt",
+      "status": "NOT_VISIBLE",
+      "confidence": 0.99,
+      "reasoning": "Zero or negligible visible pixels in CAD view (occluded/back-facing).",
+      "cad_bbox": null,
+      "real_bbox": null,
+      "cad_area_px": 0,
+      "metrics": {
+        "edge_density_real": null,
+        "edge_density_cad": null,
+        "gradient_mag_real": null,
+        "lbp_similarity": null,
+        "ssim_score": null,
+        "ncc_score": null,
+        "edge_iou_score": null,
+        "contrast_against_surrounding": null,
+        "boundary_coverage": null
+      }
+    },
+    {
+      "name": "Bolts_M8_5",
+      "pixel_value": 27,
+      "category": "fastener_bolt",
+      "status": "NOT_VISIBLE",
+      "confidence": 0.99,
+      "reasoning": "Zero or negligible visible pixels in CAD view (occluded/back-facing).",
+      "cad_bbox": null,
+      "real_bbox": null,
+      "cad_area_px": 0,
+      "metrics": {
+        "edge_density_real": null,
+        "edge_density_cad": null,
+        "gradient_mag_real": null,
+        "lbp_similarity": null,
+        "ssim_score": null,
+        "ncc_score": null,
+        "edge_iou_score": null,
+        "contrast_against_surrounding": null,
+        "boundary_coverage": null
+      }
+    },
+    {
+      "name": "Bolts_M8_4",
+      "pixel_value": 28,
+      "category": "fastener_bolt",
+      "status": "PRESENT",
+      "confidence": 0.9799,
+      "reasoning": "3D metallic fastener signature detected (gmag=76.9 vs plate 4.2, IQR=102, edge_dens=0.226).",
+      "cad_bbox": [
+        1080,
+        1167,
+        1195,
+        1300
+      ],
+      "real_bbox": [
+        1080,
+        1172,
+        1194,
+        1303
+      ],
+      "cad_area_px": 11899,
+      "metrics": {
+        "edge_density_real": 0.2264,
+        "edge_density_cad": 0.021,
+        "gradient_mag_real": 76.9236,
+        "lbp_similarity": 0.6201,
+        "ssim_score": 0.0326,
+        "ncc_score": 0.4644,
+        "edge_iou_score": 0.5602,
+        "contrast_against_surrounding": 1.0728,
+        "boundary_coverage": 1.0
+      }
+    },
+    {
+      "name": "Bolts_M8_3",
+      "pixel_value": 29,
+      "category": "fastener_bolt",
+      "status": "PRESENT",
+      "confidence": 0.9846,
+      "reasoning": "3D metallic fastener signature detected (gmag=69.2 vs plate 4.2, IQR=105, edge_dens=0.192).",
+      "cad_bbox": [
+        1753,
+        1164,
+        1871,
+        1294
+      ],
+      "real_bbox": [
+        1744,
+        1170,
+        1862,
+        1299
+      ],
+      "cad_area_px": 11578,
+      "metrics": {
+        "edge_density_real": 0.1918,
+        "edge_density_cad": 0.0268,
+        "gradient_mag_real": 69.2418,
+        "lbp_similarity": 0.6994,
+        "ssim_score": 0.0713,
+        "ncc_score": 0.4563,
+        "edge_iou_score": 0.4949,
+        "contrast_against_surrounding": 1.0999,
+        "boundary_coverage": 1.0
+      }
+    },
+    {
+      "name": "Bolts_M8_2",
+      "pixel_value": 30,
+      "category": "fastener_bolt",
+      "status": "ABSENT",
+      "confidence": 0.68,
+      "reasoning": "Smooth surface / empty mounting hole detected (gmag=31.3, std=10.9, IQR=32); expected fastener absent.",
+      "cad_bbox": [
+        1073,
+        651,
+        1192,
+        786
+      ],
+      "real_bbox": [
+        1067,
+        662,
+        1186,
+        797
+      ],
+      "cad_area_px": 12171,
+      "metrics": {
+        "edge_density_real": 0.0907,
+        "edge_density_cad": 0.0182,
+        "gradient_mag_real": 31.269,
+        "lbp_similarity": 0.7568,
+        "ssim_score": 0.0932,
+        "ncc_score": 0.4822,
+        "edge_iou_score": 0.2756,
+        "contrast_against_surrounding": 1.2141,
+        "boundary_coverage": 1.0
+      }
+    },
+    {
+      "name": "Bolts_M8_1",
+      "pixel_value": 31,
+      "category": "fastener_bolt",
+      "status": "ABSENT",
+      "confidence": 0.7625,
+      "reasoning": "Smooth surface / empty mounting hole detected (gmag=28.6, std=14.0, IQR=37); expected fastener absent.",
+      "cad_bbox": [
+        1767,
+        659,
+        1888,
+        791
+      ],
+      "real_bbox": [
+        1756,
+        667,
+        1878,
+        800
+      ],
+      "cad_area_px": 12331,
+      "metrics": {
+        "edge_density_real": 0.0656,
+        "edge_density_cad": 0.0327,
+        "gradient_mag_real": 28.6499,
+        "lbp_similarity": 0.8654,
+        "ssim_score": 0.1169,
+        "ncc_score": 0.4717,
+        "edge_iou_score": 0.153,
+        "contrast_against_surrounding": 1.3081,
+        "boundary_coverage": 1.0
+      }
+    },
+    {
+      "name": "Box",
+      "pixel_value": 32,
+      "category": "housing_body",
+      "status": "PRESENT",
+      "confidence": 0.88,
+      "reasoning": "Structural plate/body boundary verified (edge_match=0.91, struct_ncc=0.59).",
+      "cad_bbox": [
+        535,
+        288,
+        2371,
+        1611
+      ],
+      "real_bbox": [
+        534,
+        304,
+        2364,
+        1605
+      ],
+      "cad_area_px": 1683405,
+      "metrics": {
+        "edge_density_real": 0.0086,
+        "edge_density_cad": 0.0038,
+        "gradient_mag_real": 10.5737,
+        "lbp_similarity": 0.7762,
+        "ssim_score": 0.0424,
+        "ncc_score": 0.5944,
+        "edge_iou_score": 0.9134,
+        "contrast_against_surrounding": 0.8882,
+        "boundary_coverage": 1.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+case_id,component_name,pixel_value,category,status,confidence,cad_bbox,real_bbox,edge_density_real,gradient_mag_real,ssim_score,lbp_similarity,ncc_score,edge_iou_score,reasoning
+root,Side cover 2,1,cover_plate,NOT_VISIBLE,0.99,,,,,,,,,Zero or negligible visible pixels in CAD view (occluded/back-facing).
+root,Side cover-1,2,cover_plate,PRESENT,0.875,"(1038, 622, 1914, 1319)","(1033, 633, 1903, 1322)",0.01,9.6012,0.0426,0.7104,0.5962,0.8921,"Structural plate/body boundary verified (edge_match=0.89, struct_ncc=0.60)."
+root,Large_washer-2,3,fastener_washer,NOT_VISIBLE,0.99,,,,,,,,,Zero or negligible visible pixels in CAD view (occluded/back-facing).
+root,Large_washer-3,4,fastener_washer,NOT_VISIBLE,0.99,,,,,,,,,Zero or negligible visible pixels in CAD view (occluded/back-facing).
+root,Large_washer-4,5,fastener_washer,NOT_VISIBLE,0.99,,,,,,,,,Zero or negligible visible pixels in CAD view (occluded/back-facing).
+root,Large_washer-5,6,fastener_washer,NOT_VISIBLE,0.99,,,,,,,,,Zero or negligible visible pixels in CAD view (occluded/back-facing).
+root,Large_washer-1,7,fastener_washer,NOT_VISIBLE,0.99,,,,,,,,,Zero or negligible visible pixels in CAD view (occluded/back-facing).
+root,Small_Washer_2,8,fastener_washer,NOT_VISIBLE,0.99,,,,,,,,,Zero or negligible visible pixels in CAD view (occluded/back-facing).
+root,Small_Washer_1,9,fastener_washer,NOT_VISIBLE,0.99,,,,,,,,,Zero or negligible visible pixels in CAD view (occluded/back-facing).
+root,Nuts_M10_5,10,fastener_nut,NOT_VISIBLE,0.99,,,,,,,,,Zero or negligible visible pixels in CAD view (occluded/back-facing).
+root,Nuts_M10_4,11,fastener_nut,NOT_VISIBLE,0.99,,,,,,,,,Zero or negligible visible pixels in CAD view (occluded/back-facing).
+root,Nuts_M10_3,12,fastener_nut,NOT_VISIBLE,0.99,,,,,,,,,Zero or negligible visible pixels in CAD view (occluded/back-facing).
+root,Nuts_M10_2,13,fastener_nut,NOT_VISIBLE,0.99,,,,,,,,,Zero or negligible visible pixels in CAD view (occluded/back-facing).
+root,Nuts_M10_1,14,fastener_nut,NOT_VISIBLE,0.99,,,,,,,,,Zero or negligible visible pixels in CAD view (occluded/back-facing).
+root,Bolts_M10_5,15,fastener_bolt,PRESENT,0.8318,"(548, 1332, 584, 1467)","(563, 1322, 600, 1455)",0.0351,31.4735,0.3216,0.8843,0.4925,0.3676,"3D metallic fastener signature detected (gmag=31.5 vs plate 4.2, IQR=113, edge_dens=0.035)."
+root,Bolts_M10_4,16,fastener_bolt,NOT_VISIBLE,0.99,,,,,,,,,Zero or negligible visible pixels in CAD view (occluded/back-facing).
+root,Bolts_M10_3,17,fastener_bolt,NOT_VISIBLE,0.99,,,,,,,,,Zero or negligible visible pixels in CAD view (occluded/back-facing).
+root,Bolts_M10_2,18,fastener_bolt,NOT_VISIBLE,0.99,,,,,,,,,Zero or negligible visible pixels in CAD view (occluded/back-facing).
+root,Bolts_M10_1,19,fastener_bolt,PRESENT,0.9681,"(505, 413, 545, 558)","(507, 428, 549, 573)",0.1186,58.511,0.1258,0.8724,0.4936,0.4097,"3D metallic fastener signature detected (gmag=58.5 vs plate 4.2, IQR=130, edge_dens=0.119)."
+root,Nuts_M8_6,20,fastener_nut,NOT_VISIBLE,0.99,,,,,,,,,Zero or negligible visible pixels in CAD view (occluded/back-facing).
+root,Nuts_M8_5,21,fastener_nut,NOT_VISIBLE,0.99,,,,,,,,,Zero or negligible visible pixels in CAD view (occluded/back-facing).
+root,Nuts_M8_4,22,fastener_nut,NOT_VISIBLE,0.99,,,,,,,,,Zero or negligible visible pixels in CAD view (occluded/back-facing).
+root,Nuts_M8_3,23,fastener_nut,NOT_VISIBLE,0.99,,,,,,,,,Zero or negligible visible pixels in CAD view (occluded/back-facing).
+root,Nuts_M8_2,24,fastener_nut,NOT_VISIBLE,0.99,,,,,,,,,Zero or negligible visible pixels in CAD view (occluded/back-facing).
+root,Nuts_M8_1,25,fastener_nut,NOT_VISIBLE,0.99,,,,,,,,,Zero or negligible visible pixels in CAD view (occluded/back-facing).
+root,Bolts_M8_6,26,fastener_bolt,NOT_VISIBLE,0.99,,,,,,,,,Zero or negligible visible pixels in CAD view (occluded/back-facing).
+root,Bolts_M8_5,27,fastener_bolt,NOT_VISIBLE,0.99,,,,,,,,,Zero or negligible visible pixels in CAD view (occluded/back-facing).
+root,Bolts_M8_4,28,fastener_bolt,PRESENT,0.9799,"(1080, 1167, 1195, 1300)","(1080, 1172, 1194, 1303)",0.2264,76.9236,0.0326,0.6201,0.4644,0.5602,"3D metallic fastener signature detected (gmag=76.9 vs plate 4.2, IQR=102, edge_dens=0.226)."
+root,Bolts_M8_3,29,fastener_bolt,PRESENT,0.9846,"(1753, 1164, 1871, 1294)","(1744, 1170, 1862, 1299)",0.1918,69.2418,0.0713,0.6994,0.4563,0.4949,"3D metallic fastener signature detected (gmag=69.2 vs plate 4.2, IQR=105, edge_dens=0.192)."
+root,Bolts_M8_2,30,fastener_bolt,ABSENT,0.68,"(1073, 651, 1192, 786)","(1067, 662, 1186, 797)",0.0907,31.269,0.0932,0.7568,0.4822,0.2756,"Smooth surface / empty mounting hole detected (gmag=31.3, std=10.9, IQR=32); expected fastener absent."
+root,Bolts_M8_1,31,fastener_bolt,ABSENT,0.7625,"(1767, 659, 1888, 791)","(1756, 667, 1878, 800)",0.0656,28.6499,0.1169,0.8654,0.4717,0.153,"Smooth surface / empty mounting hole detected (gmag=28.6, std=14.0, IQR=37); expected fastener absent."
+root,Box,32,housing_body,PRESENT,0.88,"(535, 288, 2371, 1611)","(534, 304, 2364, 1605)",0.0086,10.5737,0.0424,0.7762,0.5944,0.9134,"Structural plate/body boundary verified (edge_match=0.91, struct_ncc=0.59)."

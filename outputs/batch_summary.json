@@ -1,0 +1,15 @@
+{
+  "total_cases": 1,
+  "cases": [
+    {
+      "expected_parts": 32,
+      "visible_parts": 8,
+      "present": 6,
+      "absent": 2,
+      "not_visible": 24,
+      "uncertain": 0,
+      "verified_completeness_pct": 75.0,
+      "case_id": "root"
+    }
+  ]
+}
